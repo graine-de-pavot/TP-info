@@ -12,3 +12,6 @@ Les fonctionnalités suivantes sont le suivi des commits.
 
 * Technologies : 
 Les technologies utilisées ici sont GITHUB sur un navigateur et NetBeans.
+
+* Utilisation :
+Ouvrir le main et entrer un persona (ici par défaut léo 10ans). Le système nous dit s'il peut aller voir un film d'horreur réservé aux personnes majeures ou non.
