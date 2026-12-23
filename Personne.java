@@ -9,5 +9,11 @@ package projetjava;
  * @author mathi
  */
 public class Personne {
-    
+    private String nom;
+    private int age;
+
+    if (age >= 18) {
+            return "tu peux passer";
+        }
+    return "trop jeune"
 }
